@@ -27,6 +27,7 @@
 - [📦 iPadn](#-ipadn-get-back-removed-app-store-apps) — get back removed App Store apps
 - [🤖 Andarium](#-andarium-full-android-on-your-iphone) — full Android on your iPhone
 - [🛠️ GestaltEdit & GestaltX](#️-gestaltedit--gestaltx-unlock-hidden-iphone-features) — unlock hidden iPhone features
+- [✨ Facet](#-facet-deep-ios-customization-without-a-jailbreak) — deep iOS customization: camera switches, Liquid Glass, permanent AirDrop
 - [🧰 More tools](#-more-tools-in-my-source) — LiveContainer, Feather, UTM, Yattee, VLC, iSH, SideStore, AltStore, SparseBox and Erosion
 - [🐦 Flappy Bird](#-flappy-bird)
 - [🎮 Game emulators](#-game-emulators-in-my-source) — Delta, DolphiniOS, PPSSPP, Provenance, MeloNX and RetroArch
@@ -275,6 +276,26 @@ Note: the app you accelerate must support JIT (`get-task-allow` entitlement). On
 ### ⚠️ Important
 MobileGestalt is internal system configuration. A bad value can break iPhone features and even force a restore. Back up before touching anything, change one thing at a time, don't touch what you don't understand, and never edit with two apps at once. An iOS update can wipe the changes.
 
+## ✨ Facet: deep iOS customization without a jailbreak
+
+[github.com/huami1314/Facet](https://github.com/huami1314/Facet) — from huamidev, the creator of GestaltX. Open source (GPL-3.0) and free. It unlocks hidden system settings on **iOS 26.0–27.4 beta** (or TrollStore), no App Group or pairing file needed, and it's in [my source](https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json), updating itself whenever a new official version comes out.
+
+### What it can do
+- **Camera switches**: Smart Framing (the camera follows and centers you by itself), Cinematic audio mixing, TrueVideo, live histogram, telephoto picture-in-picture, pro viewfinder indicators and dual front & rear video
+- **Liquid Glass**: remove the black shadows and bright specular borders, classic Dock blur, flat icons, opacity fine-tuning
+- **AirDrop**: permanent "Everyone" mode, no 10-minute revert back to Contacts Only
+- **Apple Watch pairing**: pair an iPhone and Watch across versions that normally can't pair, keeping your Watch data (it does not add watch faces)
+- **Home Screen & system**: custom app icons and badges, status bar overrides (carrier, signal in dBm, seconds in the time), CarPlay wallpapers, Wallet card faces, passcode keypad themes, Safari without the 500-tab limit, call recording tones and Control Center widgets
+- **Backups**: automatic backups with one-tap restore on almost everything
+
+### How to install it
+1. Add my source in SideStore: `https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json`
+2. Search **Facet** and install it (or download the .ipa from [github.com/huami1314/Facet/releases](https://github.com/huami1314/Facet/releases) and import it into SideStore, AltStore or LiveContainer).
+3. Open it, pick a tool and tap **Apply**. Camera and Safari switches apply when you close and reopen that app; others ask for **Refresh SpringBoard**.
+
+### ⚠️ Important
+Facet touches internal system configuration. Turn on features from other models **one at a time and with a backup**: a switch your hardware doesn't support may do nothing or break something — turning on Apple Intelligence on an unsupported model once left an iPhone with no microphone and no Siri, and forced a full restore. If something goes wrong, turn the switch off, tap **Apply** and reopen the app to revert it. Personal Photographer needs Apple Intelligence, so on a regular iPhone 15 it won't really work.
+
 ## 🧰 More tools in my source
 
 Three more open-source tools from the same world, all in [my source](https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json) and updating themselves:
@@ -355,6 +376,7 @@ Install any of them the same way: add my source in SideStore, search the emulato
 - [📦 iPadn](#-ipadn-recupera-apps-removidas-de-la-app-store) — recupera apps removidas de la App Store
 - [🤖 Andarium](#-andarium-android-completo-en-tu-iphone) — Android completo en tu iPhone
 - [🛠️ GestaltEdit y GestaltX](#️-gestaltedit-y-gestaltx-activa-funciones-ocultas-del-iphone) — activa funciones ocultas del iPhone
+- [✨ Facet](#-facet-personalización-profunda-de-ios-sin-jailbreak) — personalización profunda: cámara, Liquid Glass, AirDrop permanente
 - [🧰 Más herramientas](#-más-herramientas-en-mi-fuente) — LiveContainer, Feather, UTM, Yattee, VLC, iSH, SideStore, AltStore, SparseBox y Erosion
 - [🐦 Flappy Bird](#-flappy-bird-1)
 - [🎮 Emuladores de juegos](#-emuladores-de-juegos-en-mi-fuente) — Delta, DolphiniOS, PPSSPP, Provenance, MeloNX y RetroArch
@@ -577,6 +599,26 @@ Ojo: la app que aceleres debe soportar JIT (entitlement `get-task-allow`). En iO
 
 ### ⚠️ Importante
 MobileGestalt es configuración interna del sistema. Un valor malo puede romper funciones del iPhone y hasta obligar a restaurarlo. Respalda antes de tocar nada, cambia una cosa a la vez, no toques lo que no entiendas y nunca edites con dos apps a la vez. Una actualización de iOS puede borrar los cambios.
+
+## ✨ Facet: personalización profunda de iOS sin jailbreak
+
+[github.com/huami1314/Facet](https://github.com/huami1314/Facet) — de huamidev, el creador de GestaltX. Código abierto (GPL-3.0) y gratis. Desbloquea ajustes ocultos del sistema en **iOS 26.0–27.4 beta** (o TrollStore), sin App Group ni archivo de emparejamiento, y está en [mi fuente](https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json), actualizándose sola cada vez que sale una versión oficial nueva.
+
+### Qué puede hacer
+- **Interruptores de cámara**: Smart Framing (la cámara te sigue y te centra sola), Cinematic audio mixing, TrueVideo, histograma en vivo, picture-in-picture del telefoto, indicadores profesionales y video dual frontal/trasero
+- **Liquid Glass**: quitar las sombras negras y los bordes brillantes, Dock con blur clásico, iconos planos y ajustar la opacidad
+- **AirDrop**: modo «Todos» permanente, sin que se revierta a Solo contactos a los 10 minutos
+- **Emparejar Apple Watch**: empareja un iPhone y un Watch entre versiones que normalmente no se pueden emparejar, sin perder los datos del Watch (no agrega esferas)
+- **Pantalla de inicio y sistema**: iconos personalizados y badges de apps, barra de estado (operador, señal en dBm, segundos en la hora), fondos de CarPlay, caras de tarjetas de Wallet, tema del teclado de código, Safari sin límite de 500 pestañas, tonos de grabación de llamada y widgets de Control Center
+- **Respaldos**: respaldos automáticos y restauración con un toque en casi todo
+
+### Cómo instalarla
+1. Agrega mi fuente en SideStore: `https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json`
+2. Busca **Facet** e instálala (o baja el .ipa de [github.com/huami1314/Facet/releases](https://github.com/huami1314/Facet/releases) e impórtalo en SideStore, AltStore o LiveContainer).
+3. Ábrela, elige la herramienta y toca **Apply**. Los interruptores de Cámara y Safari aplican al cerrar y reabrir esa app; otros piden **Refresh SpringBoard**.
+
+### ⚠️ Importante
+Facet toca configuración interna del sistema. Activa las funciones de otros modelos **de una en una y con respaldo**: un interruptor que tu hardware no soporta puede no hacer nada o romper algo — activar Apple Intelligence en un modelo sin soporte ya dejó un iPhone sin micrófono ni Siri y obligó a formatearlo. Si algo falla, apaga el interruptor, toca **Apply** y reabre la app para revertir. Personal Photographer necesita Apple Intelligence, así que en un iPhone 15 normal no va a funcionar de verdad.
 
 ## 🧰 Más herramientas en mi fuente
 
